@@ -22,3 +22,9 @@ python3 bug_buster.py
 ```
 
 Requires Python 3. It uses only the standard library, so there's nothing to install.
+
+---
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
